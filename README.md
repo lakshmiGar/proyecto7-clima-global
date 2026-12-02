@@ -77,6 +77,13 @@ jupyter notebook climaGlobal.ipynb
 ## Resultado destacado
 
 El país con mayor variación de temperatura entre su mes más frío y su mes más caluroso es **Mongolia**.
+## Conclusiones
+
+- El país con mayor variación de temperatura entre su mes más frío y su mes más caluroso es **Mongolia**.
+- La limpieza fue clave: se eliminaron los registros con -99 (dato faltante), los años anteriores a 1995 y los duplicados antes de calcular cualquier promedio.
+- El ranking anual se reinicia correctamente en cada año gracias a `Window.partitionBy("Year")`.
+- Las categorías (Muy caluroso, Templado, Frío) permitieron clasificar todos los registros y comparar ciudades de climas muy distintos.
+- El análisis se hizo con PySpark sobre 2,906,327 registros diarios de temperatura por ciudad.
 
 ## Tecnologías
 
